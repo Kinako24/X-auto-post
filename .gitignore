@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+user_data/
+.playwright/
+node_modules/
+.cache/
+*.log
+tmp/
+chromium/
+playwright/
+playwright_user_data/
+cookies.json
+cookies_playwright.json
+auth.json
+.env
